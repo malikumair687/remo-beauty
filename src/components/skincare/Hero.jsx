@@ -89,7 +89,7 @@ const PrdctAry = [
 const Hero = () => {
   return (
     <div className=" min-h-screen">
-      <div className="px-10 mt-24">
+      <div className=" px-5 mt-30 sm:px-10 sm:mt-24">
         {/* Breadcrumb */}
         <div className="flex items-center gap-2 text-gray-500 text-sm mb-3">
           <Link to="/" className="hover:underline text-gray-600">
@@ -128,7 +128,7 @@ const Hero = () => {
       </div>
 
       {/* Product Cards */}
-      <div className="px-10 py-12 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-10">
+      <div className="px-3 sm:px-10 sm:py-12 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 xl:grid-cols-4 gap-10">
         {PrdctAry.map((product) => (
           <div
             key={product.id}
@@ -146,7 +146,7 @@ const Hero = () => {
             {/* Details */}
             <div className="flex flex-col justify-between flex-grow p-4">
               <div>
-                <h1 className="text-base font-semibold text-gray-900 mb-2 line-clamp-2 leading-tight min-h-[3rem]">
+                <h1 className="text-sm xl:text-md font-semibold text-gray-900 mb-2 line-clamp-2 leading-tight min-h-[3rem]">
                   {product.name}
                 </h1>
 
